@@ -1,2 +1,5 @@
-{"version":"1.0.1","download_url":"https://github.com/Maniek1908/ets2-vip-studio/releases/download/v1.0.1/ETS2_VIP_Studio_v1.0.1.exe","notes":"- Dodano status PLATINUM ADMIN (MANIEK1908)\n- Start w 100% po polsku + 32 jezyki po aktywacji VIP PRO"}
-
+{
+    "version":  "1.0.3",
+    "download_url":  "https://github.com/Maniek1908/ets2-vip-studio/releases/download/v1.0.3/ETS2_VIP_Studio_v1.0.3.exe",
+    "notes":  "- Platnosci Stripe (49,00 zl brutto) i automatyczna aktywacja po e-mailu\n- Pelne tlumaczenie 32 jezykow oraz wnetrza 10 modulow\n- Pasek postepu % podczas pobierania aktualizacji"
+}
